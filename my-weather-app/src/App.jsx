@@ -6,7 +6,7 @@ import WeatherCard from "./components/WeatherCard";
 function App() {
   const [weather, setWeather] = useState(null);
 
-  const API_KEY = "17d63ce73e131699b58dbb4bfe8a95b4"; // Replace with your OpenWeather API key
+  const API_KEY = "17d63ce73e131699b58dbb4bfe8a95b4";
 
   const getWeather = async (city) => {
     try {
